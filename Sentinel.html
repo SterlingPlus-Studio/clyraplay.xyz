@@ -697,6 +697,8 @@
     min-height: 82px; flex-shrink: 0;
   }
   .waifu-info.shop-info { justify-content: space-between; }
+  .catalog-origin { color: var(--muted); font-size: 10px; line-height: 1.35; margin-top: -5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .catalog-summary { color: var(--text-2); font-size: 12px; margin: 0 0 14px 4px; }
 
   .waifu-name {
     font-size: 12px; font-weight: 700;
@@ -1117,6 +1119,7 @@
         <button class="nav-item active" data-tab="profile"><span class="icon" data-icon="user"></span> Perfil</button>
         <button class="nav-item" data-tab="collection"><span class="icon" data-icon="package"></span> Mi Colección</button>
         <button class="nav-item" data-tab="shop"><span class="icon" data-icon="store"></span> Tienda</button>
+        <button class="nav-item" data-tab="catalog"><span class="icon" data-icon="layers"></span> Catálogo</button>
       </div>
     </aside>
 
@@ -1249,6 +1252,34 @@
         <div class="waifu-grid" id="shop-grid"></div>
       </div>
 
+      <div id="tab-catalog" class="tab-content">
+        <div class="tab-hero">
+          <div class="tab-hero-icon"><span class="icon" data-icon="layers"></span></div>
+          <div class="tab-hero-text">
+            <div class="tab-hero-title">Catálogo del sistema</div>
+            <div class="tab-hero-subtitle">Todos los personajes disponibles en SentinelCollection</div>
+          </div>
+        </div>
+
+        <div class="shop-search">
+          <input id="catalog-search" type="text" placeholder="Buscar personaje u origen..." autocomplete="off">
+          <button type="button" class="clear-btn" id="catalog-search-clear" aria-label="Limpiar">✕</button>
+        </div>
+
+        <div class="shop-header-row">
+          <div class="filters" id="catalog-filters">
+            <button class="active" data-catalog-filter="all">Todos</button>
+            <button data-catalog-filter="comun">Común</button>
+            <button data-catalog-filter="rara">Rara</button>
+            <button data-catalog-filter="epica">Épica</button>
+            <button data-catalog-filter="legendaria">Legendaria</button>
+            <button data-catalog-filter="exclusiva">Exclusiva</button>
+          </div>
+        </div>
+        <div class="catalog-summary" id="catalog-summary">Cargando catálogo...</div>
+        <div class="waifu-grid" id="catalog-grid"></div>
+      </div>
+
     </div>
   </div>
 
@@ -1256,6 +1287,7 @@
     <button class="mnav-btn active" data-tab="profile"><span class="icon" data-icon="user"></span> Perfil</button>
     <button class="mnav-btn" data-tab="collection"><span class="icon" data-icon="package"></span> Colección</button>
     <button class="mnav-btn" data-tab="shop"><span class="icon" data-icon="store"></span> Tienda</button>
+    <button class="mnav-btn" data-tab="catalog"><span class="icon" data-icon="layers"></span> Catálogo</button>
   </nav>
 </div>
 
@@ -1335,10 +1367,15 @@
   let unsubProfile = null;
   let unsubGameData = null;
   let unsubShopData = null;
+  let unsubCatalogData = null;
   let unsubConnection = null;
   let firebaseConnectionState = null;
   let myGameData = null;
   let shopData = { waifus: [], skins: [] };
+  let systemCharacters = [];
+  let systemCatalogLoaded = false;
+  let catalogFilter = 'all';
+  let catalogSearchQuery = '';
   let currentFilter = 'all';
   let shopFilter = 'waifus';
   let collectionTab = 'waifus';
@@ -1352,6 +1389,8 @@
   let shopDirty = true;
   let lastGameDataUpdatedAt = undefined;
   let lastShopUpdatedAt = undefined;
+  let lastCatalogUpdatedAt = undefined;
+  let catalogDirty = true;
   const rafPending = { collection: false, shop: false };
 
   let cachedOwnedForGameData = null;
@@ -1783,6 +1822,101 @@
       shopData = data;
       markShopDirty();
     });
+
+    if (unsubCatalogData) unsubCatalogData();
+    unsubCatalogData = onValue(ref(db, 'system_characters'), (snap) => {
+      const data = snap.val() || {};
+      if (data.updatedAt && data.updatedAt === lastCatalogUpdatedAt) return;
+      lastCatalogUpdatedAt = data.updatedAt;
+      systemCharacters = Array.isArray(data.characters) ? data.characters : [];
+      systemCatalogLoaded = true;
+      catalogDirty = true;
+      if ($('tab-catalog').classList.contains('active')) renderCatalog(true);
+    }, error => {
+      console.warn('[catalog] No se pudo leer el catálogo del sistema:', error?.message || error);
+      systemCatalogLoaded = false;
+      catalogDirty = true;
+      if ($('tab-catalog').classList.contains('active')) renderCatalog(true);
+    });
+  }
+
+  // ================= RENDER CATÁLOGO COMPLETO =================
+  function renderCatalog(force = false) {
+    const grid = $('catalog-grid');
+    if (!grid) return;
+    if (!force && !$('tab-catalog').classList.contains('active')) {
+      catalogDirty = true;
+      return;
+    }
+    catalogDirty = false;
+    cleanupGridObservers(grid);
+    grid.innerHTML = '';
+
+    if (!systemCatalogLoaded) {
+      $('catalog-summary').textContent = 'Conectando con el catálogo del sistema...';
+      grid.innerHTML = '<div class="empty-state">No se pudo cargar el catálogo. Comprueba la conexión con Firebase.</div>';
+      return;
+    }
+
+    const order = { exclusiva: 0, legendaria: 1, epica: 2, rara: 3, comun: 4 };
+    const query = catalogSearchQuery.trim().toLocaleLowerCase('es');
+    let list = systemCharacters.filter(item => {
+      const rarity = String(item?.rarity || 'comun').toLowerCase();
+      if (catalogFilter !== 'all' && rarity !== catalogFilter) return false;
+      if (!query) return true;
+      return String(item?.name || '').toLocaleLowerCase('es').includes(query)
+        || String(item?.origin || '').toLocaleLowerCase('es').includes(query);
+    });
+    list.sort((a, b) => (order[String(a.rarity || 'comun').toLowerCase()] ?? 9) - (order[String(b.rarity || 'comun').toLowerCase()] ?? 9)
+      || String(a.name || '').localeCompare(String(b.name || ''), 'es'));
+
+    $('catalog-summary').textContent = `${list.length.toLocaleString('es')} de ${systemCharacters.length.toLocaleString('es')} personajes del sistema`;
+    if (!list.length) {
+      grid.innerHTML = '<div class="empty-state">No hay personajes que coincidan con la búsqueda o el filtro.</div>';
+      return;
+    }
+
+    const frag = document.createDocumentFragment();
+    list.forEach(item => {
+      const name = String(item?.name || '').trim();
+      if (!name) return;
+      const rarity = String(item?.rarity || 'comun').toLowerCase();
+      const card = document.createElement('div');
+      card.className = 'waifu-card';
+      card.dataset.r = rarity;
+
+      const imgDiv = document.createElement('div');
+      imgDiv.className = 'waifu-img';
+      imgDiv.dataset.name = name;
+      imgDiv.dataset.type = 'waifu';
+
+      const badge = document.createElement('div');
+      badge.className = 'waifu-badge';
+      badge.textContent = 'Sistema';
+      imgDiv.appendChild(badge);
+
+      const rBadge = document.createElement('div');
+      rBadge.className = 'waifu-rarity-badge';
+      rBadge.textContent = rarity;
+      imgDiv.appendChild(rBadge);
+
+      const info = document.createElement('div');
+      info.className = 'waifu-info';
+      const title = document.createElement('div');
+      title.className = 'waifu-name';
+      title.textContent = name;
+      title.title = name;
+      const origin = document.createElement('div');
+      origin.className = 'catalog-origin';
+      origin.textContent = String(item.origin || 'Origen desconocido');
+      origin.title = origin.textContent;
+      info.append(title, origin);
+
+      card.append(imgDiv, info);
+      frag.appendChild(card);
+      observeImg(imgDiv);
+    });
+    grid.appendChild(frag);
   }
 
   // ================= RENDER COLECCIÓN =================
@@ -2260,6 +2394,7 @@
   function switchTab(tab) {
     if (tab === 'collection' && collectionDirty) renderCollection(true);
     if (tab === 'shop' && shopDirty) renderShop(true);
+    if (tab === 'catalog' && catalogDirty) renderCatalog(true);
 
     document.querySelectorAll('.nav-item[data-tab]').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
     document.querySelectorAll('.mnav-btn[data-tab]').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
@@ -2303,6 +2438,33 @@
     };
   });
 
+  document.querySelectorAll('#catalog-filters button').forEach(btn => {
+    btn.onclick = () => {
+      document.querySelectorAll('#catalog-filters button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      catalogFilter = btn.dataset.catalogFilter || 'all';
+      renderCatalog(true);
+    };
+  });
+
+  const catalogSearchInput = $('catalog-search');
+  const catalogSearchClear = $('catalog-search-clear');
+  let catalogSearchTimer = null;
+  catalogSearchInput.addEventListener('input', () => {
+    catalogSearchQuery = catalogSearchInput.value;
+    catalogSearchClear.classList.toggle('visible', catalogSearchQuery.length > 0);
+    clearTimeout(catalogSearchTimer);
+    catalogSearchTimer = setTimeout(() => renderCatalog(true), 180);
+  });
+  catalogSearchClear.addEventListener('click', () => {
+    catalogSearchInput.value = '';
+    catalogSearchQuery = '';
+    catalogSearchClear.classList.remove('visible');
+    catalogSearchInput.focus();
+    clearTimeout(catalogSearchTimer);
+    renderCatalog(true);
+  });
+
   $('toggle-hide-mine').addEventListener('change', (e) => {
     hideMine = e.target.checked;
     markShopDirty();
@@ -2340,6 +2502,7 @@
       if (unsubProfile) unsubProfile();
       if (unsubGameData) unsubGameData();
       if (unsubShopData) unsubShopData();
+      if (unsubCatalogData) unsubCatalogData();
       if (unsubConnection) unsubConnection();
       try { closeSkinsView(); } catch (e) {}
       document.querySelectorAll('.waifu-img').forEach(el => {
