@@ -1555,9 +1555,10 @@
           if(url){if(isKeyVisible(key))imageCache.set(key,url);idbSetImg(key,url);} resolve(url||null); };
         unsub=onValue(resRef,snap=>{ const res=snap.val(); if(!res)return;
           if(res.success&&res.base64){const mime=/^[a-z0-9.+-]+$/i.test(String(res.mime||''))?res.mime:'jpeg';finish(`data:image/${mime};base64,${res.base64}`);}else finish(null);
-        },()=>finish(null));
-        set(reqRef,{type:normalizedType,target:String(target),createdAt:Date.now()}).catch(()=>finish(null));
-        timer=setTimeout(()=>finish(null),20000);
+        },error=>{ console.warn('[images] Firebase no permitió leer la respuesta:',error?.message||error); finish(null); });
+        set(reqRef,{type:normalizedType,target:String(target),createdAt:Date.now()}).catch(error=>{ console.warn('[images] Firebase no permitió solicitar la imagen:',error?.message||error); finish(null); });
+        // El bot puede necesitar varios reintentos cuando la conexión está lenta.
+        timer=setTimeout(()=>finish(null),45000);
       });
     })();
     pendingRequests.set(key,promise);
@@ -1602,6 +1603,7 @@
         owner: auth.currentUser.uid, username, status: 'pending', createdAt: Date.now()
       });
       show('screen-code');
+      setMsg('msg-code', 'Solicitud enviada. Esperando al bot...', 'ok');
       $('code-inputs').querySelector('input').focus();
       listenToRequest();
     } catch (e) {
@@ -1616,10 +1618,13 @@
     unsubRequest = onValue(ref(db, 'login_requests/' + currentRequestId), (snap) => {
       const d = snap.val();
       if (!d) return;
-      if (d.status === 'ready') setMsg('msg-code', 'Código enviado.', 'ok');
+      if (d.status === 'sending') setMsg('msg-code', 'Enviando el código a Telegram...', 'ok');
+      if (d.status === 'ready') setMsg('msg-code', 'Código enviado. Revisa el chat del bot.', 'ok');
       if (d.status === 'error') {
-        setMsg('msg-code', '❌ ' + d.error, 'err');
+        setMsg('msg-code', '❌ ' + (d.error || 'No se pudo procesar la solicitud.'), 'err');
         $('btn-verify').disabled = false;
+        $('btn-request').disabled = false;
+        $('btn-request').textContent = 'Enviar código';
       }
       if (d.status === 'verified' && d.customToken) {
         unsubRequest();
@@ -1628,6 +1633,12 @@
           setMsg('msg-code', '❌ ' + e.message, 'err'); $('btn-verify').disabled = false;
         });
       }
+    }, error => {
+      console.error('[login] Error leyendo el estado de acceso en Firebase:',error?.message||error);
+      setMsg('msg-code', 'Firebase no permite leer el estado de acceso: ' + (error?.message || 'error de conexión'), 'err');
+      $('btn-verify').disabled = false;
+      $('btn-request').disabled = false;
+      $('btn-request').textContent = 'Enviar código';
     });
   }
 
