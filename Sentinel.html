@@ -1475,10 +1475,28 @@
     if(t!=='avatar') n=n.toLocaleLowerCase();
     return `${t}_${n}`;
   }
+  // Caché LRU en memoria: mantiene las imágenes entre cambios de pestaña y
+  // evita volver a leerlas de IndexedDB/Firebase cada vez que se reconstruye una tarjeta.
+  const IMAGE_MEMORY_CACHE_LIMIT = 180;
   const imageCache=new Map(), pendingRequests=new Map(), visibleImageContainers=new Map();
   const imageRetryTimers=new WeakMap(), imageRetryCounts=new WeakMap();
   const hasIntersectionObserver=typeof IntersectionObserver!=='undefined';
-  function isKeyVisible(key) { return !hasIntersectionObserver||(visibleImageContainers.get(key)?.size||0)>0; }
+  function getMemoryImage(key) {
+    if (!imageCache.has(key)) return null;
+    const value = imageCache.get(key);
+    imageCache.delete(key);
+    imageCache.set(key, value);
+    return value;
+  }
+  function rememberMemoryImage(key, value) {
+    if (!key || !value) return;
+    if (imageCache.has(key)) imageCache.delete(key);
+    imageCache.set(key, value);
+    while (imageCache.size > IMAGE_MEMORY_CACHE_LIMIT) {
+      const oldestKey = imageCache.keys().next().value;
+      imageCache.delete(oldestKey);
+    }
+  }
   function isContainerVisible(el,key) { return !!el?.isConnected&&(!hasIntersectionObserver||visibleImageContainers.get(key)?.has(el)===true); }
   function clearContainerImage(el) {
     const timer=imageRetryTimers.get(el); if(timer)clearTimeout(timer);
@@ -1487,11 +1505,13 @@
     if(img){ img.onload=null; img.onerror=null; img.removeAttribute('src'); img.remove(); }
     el.dataset.imageLoading='false';
   }
-  function releaseVisibleImageContainer(el) {
+  function releaseVisibleImageContainer(el, discardImage = false) {
     if(!el)return;
     const key=getImageCacheKey(el.dataset.type,el.dataset.name), users=visibleImageContainers.get(key);
-    if(users){ users.delete(el); if(!users.size){ visibleImageContainers.delete(key); imageCache.delete(key); } }
-    clearContainerImage(el);
+    if(users){ users.delete(el); if(!users.size) visibleImageContainers.delete(key); }
+    // Salir del viewport o cambiar de pestaña no debe destruir la imagen ya
+    // descargada. Solo se libera el elemento cuando su tarjeta va a eliminarse.
+    if (discardImage) clearContainerImage(el);
   }
   function retryImage(el,key) {
     if(!isContainerVisible(el,key))return;
@@ -1505,7 +1525,12 @@
     const type=normalizeImageType(el.dataset.type||'waifu'), target=String(el.dataset.name||'').trim(); if(!target)return;
     const key=getImageCacheKey(type,target); if(!isContainerVisible(el,key))return;
     const current=el.querySelector('img');
-    if(current?.classList.contains('loaded')&&current.dataset.cacheKey===key)return;
+    // Si la tarjeta ya conserva un src válido, no volver a asignarlo: eso
+    // fuerza una nueva decodificación y provoca parpadeos al cambiar de pestaña.
+    if(current && current.dataset.cacheKey===key && current.getAttribute('src')) {
+      if(current.complete && current.naturalWidth>0) current.classList.add('loaded');
+      return;
+    }
     if(el.dataset.imageLoading==='true'&&el.dataset.imageKey===key)return;
     el.dataset.imageKey=key; el.dataset.imageLoading='true';
     try {
@@ -1514,7 +1539,7 @@
       if(!isContainerVisible(el,key)||el.dataset.imageKey!==key)return;
       let img=el.querySelector('img');
       if(!img){ img=document.createElement('img'); img.decoding='async'; img.loading='eager'; img.draggable=false; img.alt=''; img.dataset.cacheKey=key; el.insertBefore(img,el.firstChild); }
-      img.onload=()=>{ if(isContainerVisible(el,key)&&el.querySelector('img')===img){img.classList.add('loaded');imageRetryCounts.delete(el);}else{img.removeAttribute('src');img.remove();} };
+      img.onload=()=>{ if(el.isConnected&&el.querySelector('img')===img){img.classList.add('loaded');imageRetryCounts.delete(el);} };
       img.onerror=()=>{ if(el.querySelector('img')!==img)return; imageCache.delete(key); idbDeleteImg(key); idbDeleteImg(`${type}_${target}`); img.removeAttribute('src'); img.remove(); retryImage(el,key); };
       img.src=url; if(img.complete&&img.naturalWidth>0)img.classList.add('loaded');
     } catch(e){ console.warn('[images] Error al cargar',key,e?.message||e); retryImage(el,key); }
@@ -1525,7 +1550,7 @@
       if(entry.isIntersecting){ let set=visibleImageContainers.get(key); if(!set)visibleImageContainers.set(key,set=new Set()); set.add(el); loadImageForContainer(el); }
       else releaseVisibleImageContainer(el);
     }
-  },{rootMargin:'0px',threshold:0.01}):{observe:el=>loadImageForContainer(el),unobserve:()=>{}};
+  },{rootMargin:'320px 0px',threshold:0.01}):{observe:el=>loadImageForContainer(el),unobserve:()=>{}};
 
   document.addEventListener('visibilitychange', () => {
     document.querySelectorAll('.waifu-img').forEach(el => {
@@ -1540,19 +1565,20 @@
 
   async function getLocalImage(type,target) {
     const normalizedType=normalizeImageType(type), key=getImageCacheKey(normalizedType,target);
-    if(imageCache.has(key))return imageCache.get(key);
+    const memoryImage=getMemoryImage(key);
+    if(memoryImage)return memoryImage;
     if(pendingRequests.has(key))return pendingRequests.get(key);
     const promise=(async()=>{
       const legacyKey=`${normalizedType}_${String(target??'').trim().normalize('NFC')}`;
       const stored=await idbGetImg(key).catch(()=>null) || await idbGetImg(legacyKey).catch(()=>null);
-      if(stored){if(isKeyVisible(key))imageCache.set(key,stored);if(legacyKey!==key)idbSetImg(key,stored);return stored;}
+      if(stored){rememberMemoryImage(key,stored);if(legacyKey!==key)idbSetImg(key,stored);return stored;}
       return new Promise(resolve=>{
         const id='img_'+Date.now()+'_'+Math.random().toString(36).slice(2,10);
         const reqRef=ref(db,'image_requests/'+id), resRef=ref(db,'image_responses/'+id);
         let done=false,unsub=null,timer=null;
         const finish=url=>{ if(done)return; done=true; if(timer)clearTimeout(timer); try{unsub&&unsub();}catch{}
           set(reqRef,null).catch(()=>{}); set(resRef,null).catch(()=>{});
-          if(url){if(isKeyVisible(key))imageCache.set(key,url);idbSetImg(key,url);} resolve(url||null); };
+          if(url){rememberMemoryImage(key,url);idbSetImg(key,url);} resolve(url||null); };
         unsub=onValue(resRef,snap=>{ const res=snap.val(); if(!res)return;
           if(res.success&&res.base64){const mime=/^[a-z0-9.+-]+$/i.test(String(res.mime||''))?res.mime:'jpeg';finish(`data:image/${mime};base64,${res.base64}`);}else finish(null);
         },error=>{ console.warn('[images] Firebase no permitió leer la respuesta:',error?.message||error); finish(null); });
@@ -1575,7 +1601,7 @@
     if (!grid) return;
     grid.querySelectorAll('.waifu-img').forEach(el => {
       try { imageLoadObserver.unobserve(el); } catch {}
-      releaseVisibleImageContainer(el);
+      releaseVisibleImageContainer(el, true);
     });
   }
 
@@ -1930,7 +1956,7 @@
     const grid = $('skins-screen-grid');
     grid.querySelectorAll('.waifu-img').forEach(el => {
       try { imageLoadObserver.unobserve(el); } catch {}
-      releaseVisibleImageContainer(el);
+      releaseVisibleImageContainer(el, true);
     });
     grid.innerHTML = '';
 
@@ -2023,7 +2049,7 @@
     const grid = $('skins-screen-grid');
     grid.querySelectorAll('.waifu-img').forEach(el => {
       try { imageLoadObserver.unobserve(el); } catch {}
-      releaseVisibleImageContainer(el);
+      releaseVisibleImageContainer(el, true);
     });
     grid.innerHTML = '';
     $('skins-screen').classList.remove('active');
@@ -2167,7 +2193,7 @@
                 setTimeout(() => {
                   try {
                     const imageEl = card.querySelector('.waifu-img');
-                    if (imageEl) { imageLoadObserver.unobserve(imageEl); releaseVisibleImageContainer(imageEl); }
+                    if (imageEl) { imageLoadObserver.unobserve(imageEl); releaseVisibleImageContainer(imageEl, true); }
                   } catch {}
                   card.remove();
                 }, 300);
@@ -2287,7 +2313,7 @@
       try { closeSkinsView(); } catch (e) {}
       document.querySelectorAll('.waifu-img').forEach(el => {
         try { imageLoadObserver.unobserve(el); } catch {}
-        releaseVisibleImageContainer(el);
+        releaseVisibleImageContainer(el, true);
       });
       imageCache.clear();
     } catch (e) {}
