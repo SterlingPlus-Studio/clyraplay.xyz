@@ -1335,6 +1335,8 @@
   let unsubProfile = null;
   let unsubGameData = null;
   let unsubShopData = null;
+  let unsubConnection = null;
+  let firebaseConnectionState = null;
   let myGameData = null;
   let shopData = { waifus: [], skins: [] };
   let currentFilter = 'all';
@@ -1592,7 +1594,19 @@
   }
 
   async function requestSync(uid) {
-    await set(ref(db, 'sync_requests/' + uid), { userId: uid, createdAt: Date.now() }).catch(()=>{});
+    let lastError = null;
+    for (let attempt = 1; attempt <= 3; attempt++) {
+      try {
+        await set(ref(db, 'sync_requests/' + uid), { userId: uid, createdAt: Date.now() });
+        return true;
+      } catch (error) {
+        lastError = error;
+        if (attempt < 3) await new Promise(resolve => setTimeout(resolve, 500 * attempt));
+      }
+    }
+    console.error('[sync] No se pudo solicitar la sincronización inicial:', lastError?.message || lastError);
+    showToast('No se pudo actualizar la información desde el bot. Se reintentará al volver a conectar.', 'error');
+    return false;
   }
 
   function observeImg(el) { if (el) imageLoadObserver.observe(el); }
@@ -1690,6 +1704,20 @@
   function loadDashboard(uid) {
     show('screen-panel');
 
+    // Firebase vuelve a conectar sus listeners automáticamente. Al detectar
+    // una reconexión, pedimos una sincronización del bot solo si no hay otra
+    // solicitud pendiente en esta sesión.
+    if (unsubConnection) unsubConnection();
+    firebaseConnectionState = null;
+    unsubConnection = onValue(ref(db, '.info/connected'), (snap) => {
+      const connected = snap.val() === true;
+      if (firebaseConnectionState === false && connected && !syncRequested && auth.currentUser?.uid === uid) {
+        syncRequested = true;
+        void requestSync(uid).then(ok => { if (!ok) syncRequested = false; });
+      }
+      firebaseConnectionState = connected;
+    }, error => console.warn('[firebase] No se pudo leer el estado de conexión:', error?.message || error));
+
     getLocalImage('avatar', uid).then(dataUrl => {
       const imgHtml = dataUrl ? `<img src="${dataUrl}" decoding="async" alt="">` : '?';
       $('p-avatar').innerHTML = imgHtml;
@@ -1707,14 +1735,16 @@
     });
 
     if (unsubGameData) unsubGameData();
+    // Cada entrada al panel solicita una sincronización inicial. La página
+    // puede mostrar primero la última copia disponible y actualizarse en vivo
+    // en cuanto el bot publica los datos locales más recientes.
+    syncRequested = false;
     unsubGameData = onValue(ref(db, 'users/' + uid + '/gameData'), (snap) => {
       const data = snap.val() || {};
 
-      if ((!data.waifusList || !data.skinsList) && !syncRequested) {
+      if (!syncRequested) {
         syncRequested = true;
-        myGameData = data;
-        requestSync(uid);
-        return;
+        void requestSync(uid).then(ok => { if (!ok) syncRequested = false; });
       }
 
       if (data.updatedAt && data.updatedAt === lastGameDataUpdatedAt) return;
@@ -2310,6 +2340,7 @@
       if (unsubProfile) unsubProfile();
       if (unsubGameData) unsubGameData();
       if (unsubShopData) unsubShopData();
+      if (unsubConnection) unsubConnection();
       try { closeSkinsView(); } catch (e) {}
       document.querySelectorAll('.waifu-img').forEach(el => {
         try { imageLoadObserver.unobserve(el); } catch {}
