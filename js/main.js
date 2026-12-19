@@ -238,7 +238,7 @@
         link: 'go:385',
         genre: 'Incesto, Los Simpsons, Disney, ',
         gallery: [
-          { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10-408404787.jpg', text: 'Detalle 1' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10-120514628.jpg', text: 'Detalle 2' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10-323923641.jpg', text: 'Detalle 3' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10-413432803.jpg', text: 'Detalle 4' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10/-2025-08-10-474503658.jpg', text: 'Detalle 5' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10/-2025-08-10-208213901.jpg', text: 'Detalle 6' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10/-2025-08-10-190903007.jpg', text: 'Detalle 7' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10/-2025-08-10-369013432.jpg', text: 'Detalle 8' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-09-11-205204961.jpg', text: 'Detalle 9' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-09-11-230813548.jpg', text: 'Detalle 10' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-09-11-48372207.jpg', text: 'Detalle 11' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-09-11-435533221.jpg', text: 'Detalle 12' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-09-11-233844643.jpg', text: 'Detalle 13' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-09-11-348653203.jpg', text: 'Detalle 14' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-09-22-287003787.jpg', text: 'Detalle 15' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-09-22-25161545.jpg', text: 'Detalle 16' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-09-30-275203843.jpg', text: 'Detalle 17' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-09-30-232411431.jpg', text: 'Detalle 18' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-10-10-358812777.jpg', text: 'Detalle 19' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-10-10-24830565.jpg', text: 'Detalle 20' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-10-19-398301938.jpg', text: 'Detalle 21' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-10-19-493212784.jpg', text: 'Detalle 22' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-10-31-31801436.jpg', text: 'Detalle 23' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-10-31-49331973.jpg', text: 'Detalle 24' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-11-13-388204859.jpg', text: 'Detalle 25' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-11-13-257313164.jpg', text: 'Detalle 26' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-11-16-456902850.jpg', text: 'Detalle 27' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-11-16-390713161.jpg', text: 'Detalle 28' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-11-26-103502371.jpg', text: 'Detalle 29' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-11-26-303313130.jpg', text: 'Detalle 30' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-12-05-396204754.jpg', text: 'Detalle 31' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-12-05-216314481.jpg', text: 'Detalle 32' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-12-18-429603687.jpg', text: 'Detalle 33' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-12-18-495114106.jpg', text: 'Detalle 34' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-12-27-51601802.jpg', text: 'Detalle 35' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-12-27-321713650.jpg', text: 'Detalle 36' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2026-01-06-159701759.jpg', text: 'Detalle 37' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2026-01-06-349713386.jpg', text: 'Detalle 38' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2026-01-10-29104863.jpg', text: 'Detalle 39' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2026-01-10-182412007.jpg', text: 'Detalle 40' }
+          { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10-408404787.jpg', text: 'Detalle 1' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10-120514628.jpg', text: 'Detalle 2' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10-323923641.jpg', text: 'Detalle 3' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10-413432803.jpg', text: 'Detalle 4' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10-2025-08-10-474503658.jpg', text: 'Detalle 5' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10-2025-08-10-208213901.jpg', text: 'Detalle 6' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10-2025-08-10-190903007.jpg', text: 'Detalle 7' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10/comic-porno-the-yellow-fantasy-16--la-lista--vcp-comico-de-sexo-hizo-un-trato-2025-08-10-2025-08-10-369013432.jpg', text: 'Detalle 8' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-09-11-205204961.jpg', text: 'Detalle 9' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-09-11-230813548.jpg', text: 'Detalle 10' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-09-11-48372207.jpg', text: 'Detalle 11' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-09-11-435533221.jpg', text: 'Detalle 12' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-09-11-233844643.jpg', text: 'Detalle 13' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-09-11-348653203.jpg', text: 'Detalle 14' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-09-22-287003787.jpg', text: 'Detalle 15' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-09-22-25161545.jpg', text: 'Detalle 16' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-09-30-275203843.jpg', text: 'Detalle 17' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-09-30-232411431.jpg', text: 'Detalle 18' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-10-10-358812777.jpg', text: 'Detalle 19' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-10-10-24830565.jpg', text: 'Detalle 20' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-10-19-398301938.jpg', text: 'Detalle 21' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-10-19-493212784.jpg', text: 'Detalle 22' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-10-31-31801436.jpg', text: 'Detalle 23' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-10-31-49331973.jpg', text: 'Detalle 24' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-11-13-388204859.jpg', text: 'Detalle 25' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-11-13-257313164.jpg', text: 'Detalle 26' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-11-16-456902850.jpg', text: 'Detalle 27' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-11-16-390713161.jpg', text: 'Detalle 28' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-11-26-103502371.jpg', text: 'Detalle 29' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-11-26-303313130.jpg', text: 'Detalle 30' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-12-05-396204754.jpg', text: 'Detalle 31' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-12-05-216314481.jpg', text: 'Detalle 32' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-12-18-429603687.jpg', text: 'Detalle 33' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-12-18-495114106.jpg', text: 'Detalle 34' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-12-27-51601802.jpg', text: 'Detalle 35' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2025-12-27-321713650.jpg', text: 'Detalle 36' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2026-01-06-159701759.jpg', text: 'Detalle 37' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2026-01-06-349713386.jpg', text: 'Detalle 38' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2026-01-10-29104863.jpg', text: 'Detalle 39' }, { src: 'https://imges.sexkomix2.com/uploads_images/-2026-01-10-182412007.jpg', text: 'Detalle 40' }
         ]
       },
 
@@ -3578,7 +3578,7 @@
         link: 'go:13',
         genre: 'San Valentín, Hentai, ',
         gallery: [
-          { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-247501075.jpg', text: 'Detalle 1' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-160614844.jpg', text: 'Detalle 2' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-129023511.jpg', text: 'Detalle 3' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-94034184.jpg', text: 'Detalle 4' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-297242486.jpg', text: 'Detalle 5' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-426651177.jpg', text: 'Detalle 6' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-336362013.jpg', text: 'Detalle 7' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-386074609.jpg', text: 'Detalle 8' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-452284830.jpg', text: 'Detalle 9' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-18119830.jpg', text: 'Detalle 10' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-501103349.jpg', text: 'Detalle 11' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-358114218.jpg', text: 'Detalle 12' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-262712422.jpg', text: 'Detalle 13' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-71713856.jpg', text: 'Detalle 14' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-3431144173.jpg', text: 'Detalle 15' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-181715699.jpg', text: 'Detalle 16' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-4790163121.jpg', text: 'Detalle 17' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-467217517.jpg', text: 'Detalle 18' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-314182153.jpg', text: 'Detalle 19' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-3115193567.jpg', text: 'Detalle 20' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-256920842.jpg', text: 'Detalle 21' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-4286213117.jpg', text: 'Detalle 22' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-3187222565.jpg', text: 'Detalle 23' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-864234382.jpg', text: 'Detalle 24' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-362241038.jpg', text: 'Detalle 25' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-2965254526.jpg', text: 'Detalle 26' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-749263680.jpg', text: 'Detalle 27' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-4495272454.jpg', text: 'Detalle 28' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-3304281163.jpg', text: 'Detalle 29' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/-2022-03-04-174601834.jpg', text: 'Detalle 30' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/-2022-03-04-292512714.jpg', text: 'Detalle 31' }
+          { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-247501075.jpg', text: 'Detalle 1' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-160614844.jpg', text: 'Detalle 2' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-129023511.jpg', text: 'Detalle 3' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-94034184.jpg', text: 'Detalle 4' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-297242486.jpg', text: 'Detalle 5' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-426651177.jpg', text: 'Detalle 6' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-336362013.jpg', text: 'Detalle 7' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-386074609.jpg', text: 'Detalle 8' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-452284830.jpg', text: 'Detalle 9' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-18119830.jpg', text: 'Detalle 10' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-501103349.jpg', text: 'Detalle 11' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-358114218.jpg', text: 'Detalle 12' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-262712422.jpg', text: 'Detalle 13' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-71713856.jpg', text: 'Detalle 14' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-3431144173.jpg', text: 'Detalle 15' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-181715699.jpg', text: 'Detalle 16' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-4790163121.jpg', text: 'Detalle 17' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-467217517.jpg', text: 'Detalle 18' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-314182153.jpg', text: 'Detalle 19' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-3115193567.jpg', text: 'Detalle 20' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-256920842.jpg', text: 'Detalle 21' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-4286213117.jpg', text: 'Detalle 22' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-3187222565.jpg', text: 'Detalle 23' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-864234382.jpg', text: 'Detalle 24' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-362241038.jpg', text: 'Detalle 25' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-2965254526.jpg', text: 'Detalle 26' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-749263680.jpg', text: 'Detalle 27' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-4495272454.jpg', text: 'Detalle 28' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-3304281163.jpg', text: 'Detalle 29' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-2022-03-04-174601834.jpg', text: 'Detalle 30' }, { src: 'https://imges.sexkomix2.com/uploads_images/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04/comic-porno-milf-valentine-comico-de-sexo-seleccion-de-artes-2022-03-04-2022-03-04-292512714.jpg', text: 'Detalle 31' }
         ]
       },
 {
@@ -3885,15 +3885,28 @@
 
         function createComicCard(comic) {
             const card = document.createElement('div');
-            card.className = 'card';
+            card.className = 'card cover-pending';
             card.style.backgroundImage = `url('${comic.src}')`;
+            const coverProbe = new Image();
+            coverProbe.onload = function() {
+                card.classList.remove('cover-pending');
+            };
+            coverProbe.onerror = function() {
+                // Si la portada no carga, el cómic no debe aparecer en ninguna sección.
+                card.classList.remove('cover-pending');
+                card.classList.add('cover-unavailable');
+                card.style.backgroundImage = 'none';
+                const topItem = card.closest('.top10-item');
+                if (topItem) topItem.remove();
+                else card.remove();
+            };
+            coverProbe.src = comic.src;
             const comicKey = (window.ClyraStats && typeof window.ClyraStats.getContentKey === 'function') ?
                 window.ClyraStats.getContentKey('comic', comic) :
                 String(comic.link || comic.text || comic.src || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(
                 /^-+|-+$/g, '');
             card.dataset.contentKey = 'comic::' + comicKey;
-            card.onclick = function() { openComicAd();
-                openComicModal(comic); };
+            card.onclick = function() { openComicModal(comic); };
 
             const badge = document.createElement('div');
             badge.className = 'card-user-badge';
@@ -3952,7 +3965,18 @@
                 var overlay = index === 2
                     ? 'linear-gradient(0deg, rgba(8,9,12,.94) 0%, rgba(8,9,12,.34) 48%, rgba(8,9,12,.06) 100%), '
                     : 'linear-gradient(0deg, rgba(8,9,12,.55) 0%, rgba(8,9,12,.12) 70%), ';
+                card.classList.add('cover-pending');
                 card.style.backgroundImage = overlay + 'url("' + comic.src.replace(/"/g, '%22') + '")';
+                var heroCoverProbe = new Image();
+                heroCoverProbe.onload = function() {
+                    card.classList.remove('cover-pending');
+                };
+                heroCoverProbe.onerror = function() {
+                    card.style.backgroundImage = 'none';
+                    card.classList.remove('has-comic-cover', 'cover-pending');
+                    card.style.visibility = 'hidden';
+                };
+                heroCoverProbe.src = comic.src;
                 card.style.backgroundSize = 'cover';
                 card.style.backgroundPosition = 'center';
                 card.style.backgroundRepeat = 'no-repeat';
@@ -3983,16 +4007,34 @@
                 });
             });
             uniqueTags = Array.from(tagsSet);
-            // Top 10: orden estable por identificador de publicación más reciente.
-            var top = [...comicsData].sort(function(a,b){ return getGoId(b.link)-getGoId(a.link); }).slice(0,10);
-            var topBox = document.getElementById('top10-container');
-            if (topBox) {
+            // Top 10: se ordena por las vistas reales registradas en Firebase.
+            function renderTop10(viewCounts) {
+                var counts = viewCounts || Object.create(null);
+                var top = [...comicsData].sort(function(a, b) {
+                    var keyA = window.ClyraStats && window.ClyraStats.getContentKey
+                        ? window.ClyraStats.getContentKey('comic', a)
+                        : slugifyText(a.link || a.text || a.src || '');
+                    var keyB = window.ClyraStats && window.ClyraStats.getContentKey
+                        ? window.ClyraStats.getContentKey('comic', b)
+                        : slugifyText(b.link || b.text || b.src || '');
+                    var viewsDifference = (Number(counts[keyB]) || 0) - (Number(counts[keyA]) || 0);
+                    return viewsDifference !== 0 ? viewsDifference : getGoId(b.link) - getGoId(a.link);
+                }).slice(0, 10);
+                var topBox = document.getElementById('top10-container');
+                if (!topBox) return;
                 topBox.innerHTML = '';
                 top.forEach(function(comic, i) {
                     var wrap = document.createElement('div'); wrap.className = 'top10-item';
-                    var num = document.createElement('span'); num.className = 'top10-number'; num.textContent = String(i+1);
-                    wrap.appendChild(num); wrap.appendChild(createComicCard(comic)); topBox.appendChild(wrap);
+                    var num = document.createElement('span'); num.className = 'top10-number'; num.textContent = String(i + 1);
+                    wrap.appendChild(num);
+                    wrap.appendChild(createComicCard(comic));
+                    topBox.appendChild(wrap);
                 });
+            }
+            // Muestra un orden provisional y lo reemplaza al recibir las estadísticas reales.
+            renderTop10({});
+            if (window.ClyraStats && typeof window.ClyraStats.onTopComics === 'function') {
+                window.ClyraStats.onTopComics(renderTop10);
             }
             var genreBox = document.getElementById('genre-sections');
             if (genreBox) {
@@ -4008,7 +4050,6 @@
                 // Ordenar de mayor a menor según la cantidad real de cómics de cada género.
                 // En caso de empate, mantener un orden alfabético estable.
                 Object.keys(genreMap)
-                    .filter(function(g) { return genreMap[g].length >= 2; })
                     .sort(function(a, b) {
                         var difference = genreMap[b].length - genreMap[a].length;
                         return difference !== 0 ? difference : a.toLowerCase().localeCompare(b.toLowerCase());
@@ -4018,9 +4059,8 @@
                         section.dataset.comicCount = String(genreMap[g].length);
                         var title = document.createElement('h2'); title.textContent = g;
                         var row = document.createElement('div'); row.className = 'horizontal-scroll genre-row';
-                        // Mantener un máximo de 18 portadas por carrusel para cuidar el rendimiento.
-                        // El orden del género se calcula usando el catálogo completo, no solo estas portadas.
-                        genreMap[g].slice(0, 18).forEach(function(c){ row.appendChild(createComicCard(c)); });
+                        // Mostrar todos los cómics disponibles en cada categoría, sin límite.
+                        genreMap[g].forEach(function(c){ row.appendChild(createComicCard(c)); });
                         section.appendChild(title); section.appendChild(row); genreBox.appendChild(section);
                     });
             }
@@ -4139,14 +4179,27 @@
             }
 
             if (comic.gallery && comic.gallery.length > 0) {
+                const totalGalleryImages = comic.gallery.length;
+                let failedGalleryImages = 0;
+                let loadedGalleryImages = 0;
                 comic.gallery.forEach(item => {
                     const img = document.createElement('img');
-                    img.src = item.src;
-                    img.alt = item.text;
+                    img.alt = item.text || 'Página del cómic';
                     img.loading = 'lazy';
+                    img.decoding = 'async';
+                    img.addEventListener('load', () => { loadedGalleryImages += 1; }, { once: true });
+                    img.addEventListener('error', () => {
+                        failedGalleryImages += 1;
+                        img.classList.add('image-load-failed');
+                        img.remove();
+                        if (failedGalleryImages === totalGalleryImages && loadedGalleryImages === 0) {
+                            body.innerHTML = '<p class="comic-images-unavailable">No se pudieron cargar las imágenes de este cómic. Inténtalo más tarde.</p>';
+                        }
+                    }, { once: true });
+                    img.src = item.src;
                     body.appendChild(img);
                 });
-            } else body.innerHTML = '<p style="color: #d0d0d0; text-align: center; margin-top: 50px;">Galería no disponible o vacía.</p>';
+            } else body.innerHTML = '<p class="comic-images-unavailable">Galería no disponible o vacía.</p>';
             modal.style.display = 'flex';
             document.body.style.overflow = 'hidden';
         }
@@ -4158,7 +4211,6 @@
             clearDeepLink();
         }
 
-        const comicAdUrl = 'https://omg10.com/4/11019975';
         const downloadModal = document.getElementById('downloadModal');
 
         function openDownloadModal() {
@@ -4188,9 +4240,6 @@
             }
         }
 
-        function openComicAd() {
-            window.open(comicAdUrl, '_blank', 'noopener,noreferrer');
-        }
 
         downloadModal.addEventListener('click', function(e) {
             if (e.target === downloadModal) {
@@ -4217,6 +4266,11 @@
 
             overlay.style.opacity = '0';
             img.style.transform = 'scale(0.9) translateZ(0)';
+            img.onerror = function() {
+                img.removeAttribute('src');
+                overlay.style.display = 'none';
+                overlay.style.opacity = '0';
+            };
             img.src = imgSrc;
             overlay.style.display = 'flex';
 

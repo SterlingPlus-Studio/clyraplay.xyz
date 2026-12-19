@@ -299,11 +299,27 @@
             });
         }
 
+        function onTopComics(callback) {
+            if (typeof callback !== "function") return function() {};
+            const topRef = rtdbRef(rtdb, "contentViews/comic");
+            return rtdbOnValue(topRef, function(snapshot) {
+                const counts = Object.create(null);
+                snapshot.forEach(function(child) {
+                    const data = child.val() || {};
+                    counts[child.key] = safeNumber(data.count, 0);
+                });
+                callback(counts);
+            }, function() {
+                callback(Object.create(null));
+            });
+        }
+
         window.ClyraStats = {
             bindCounter: bindCounter,
             recordOpen: recordOpen,
             getContentKey: getContentKey,
-            updateVisibleCounters: updateVisibleCounters
+            updateVisibleCounters: updateVisibleCounters,
+            onTopComics: onTopComics
         };
 
         function bootStats() {
